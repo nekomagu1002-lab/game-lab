@@ -1,0 +1,96 @@
+{
+  "checks": [
+    "Chrome HTTP: volume, mouse rotation, WASD relative to camera, jump, C, pause clock, retry, fall and audio",
+    "Q/E turn the camera. The first corner preserves relative camera position, angle and FOV.",
+    "C faces exit at right turn and R restores gate orientation",
+    "All stages on test build: discrete simulation inputs, collect, next, records, skins, page reload",
+    "chrome 159.0.8154.113 1366x768 file:// production: screens, keyboard, save, reload, damaged JSON",
+    "Chrome file:// v1 imports 10 clears, 25 stars, skin and settings. No new medals and v1 unchanged",
+    "v1.1.0 fixture: 10 gold, 30 stars, all skins, settings and prior records retained after reload",
+    "msedge 159.0.4402.78 1280x720 file:// production: screens, keyboard, save, reload, damaged JSON"
+  ],
+  "timing": {
+    "frames": 165,
+    "fps": 60,
+    "p95ms": 16.8,
+    "ratio": 1,
+    "drawCalls": 27,
+    "triangles": 43822
+  },
+  "runs": [
+    {
+      "stage": 1,
+      "seconds": 28.317,
+      "checkpoints": 2,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 2,
+      "seconds": 44.117,
+      "checkpoints": 2,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 3,
+      "seconds": 42.067,
+      "checkpoints": 3,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 4,
+      "seconds": 49.108,
+      "checkpoints": 3,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 5,
+      "seconds": 53.5,
+      "checkpoints": 3,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 6,
+      "seconds": 48.333,
+      "checkpoints": 3,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 7,
+      "seconds": 40.208,
+      "checkpoints": 3,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 8,
+      "seconds": 48.258,
+      "checkpoints": 3,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 9,
+      "seconds": 54.442,
+      "checkpoints": 3,
+      "stars": 3,
+      "falls": 0
+    },
+    {
+      "stage": 10,
+      "seconds": 76.525,
+      "checkpoints": 5,
+      "stars": 3,
+      "falls": 0
+    }
+  ],
+  "warnings": [
+    "using deprecated parameters for the initialization function; pass a single object instead"
+  ],
+  "errors": []
+}

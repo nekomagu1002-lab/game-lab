@@ -1,0 +1,11 @@
+{ stage: 1, frames: 298, turns: 4, seconds: 28.317 }
+{ stage: 2, frames: 460, turns: 7, seconds: 44.117 }
+{ stage: 3, frames: 551, turns: 4, seconds: 42.067 }
+{ stage: 4, frames: 517, turns: 8, seconds: 49.108 }
+{ stage: 5, frames: 600, turns: 3, seconds: 53.5 }
+{ stage: 6, frames: 512, turns: 5, seconds: 48.333 }
+{ stage: 7, frames: 432, turns: 4, seconds: 40.208 }
+{ stage: 8, frames: 512, turns: 9, seconds: 48.258 }
+{ stage: 9, frames: 633, turns: 5, seconds: 54.442 }
+{ stage: 10, frames: 836, turns: 6, seconds: 76.525 }
+Chrome 1920x1080 production key replay and reload OK. Gold medals: 10

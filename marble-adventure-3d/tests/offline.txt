@@ -1,0 +1,2 @@
+chrome 159.0.8154.113 offline file launch, play, pause, reload OK. No HTTP(S) requests.
+msedge 159.0.4402.78 offline file launch, play, pause, reload OK. No HTTP(S) requests.

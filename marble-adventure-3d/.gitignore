@@ -1,0 +1,4 @@
+node_modules/
+*.log
+/tests/verification-build.js
+/Marble-Adventure-3D-*.zip
